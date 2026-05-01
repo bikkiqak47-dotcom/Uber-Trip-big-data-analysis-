@@ -1,0 +1,18 @@
+# ============================================================
+# Uber Trip Big Data Analysis - Requirements
+# ============================================================
+# Core Big Data Framework
+pyspark>=3.5.0
+
+# Dashboard & Visualization
+streamlit>=1.30.0
+plotly>=5.18.0
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Machine Learning (bundled with PySpark, listed for clarity)
+# pyspark[ml] - MLlib comes with PySpark
+
+# Optional: Enhanced visualizations
+folium>=0.15.0
+streamlit-folium>=0.15.0

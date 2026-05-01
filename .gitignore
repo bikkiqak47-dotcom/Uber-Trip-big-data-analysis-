@@ -1,0 +1,31 @@
+# Data files (large datasets)
+uber_trips_dataset_50k.csv
+*.csv
+
+# Generated outputs
+bigdata_outputs/
+*.json
+analysis_results.json
+
+# Hadoop (external dependency)
+hadoop/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+.env
